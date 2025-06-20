@@ -1,0 +1,2 @@
+Document your tests, including the feedback you received, on your prototype wiki page in GitHub
+Create at least one wiki page for the second version of your digital prototype. The wiki page should contain important ideas, screenshots and a link to the interactive prototype or instructions on how to run the interactive digital prototype
